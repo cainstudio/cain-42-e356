@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS manifest schema\nPASS evolution\nPASS status\nPASS manifest files\nPASS manifest hashes\nPASS merkle\nPASS merkle file\nPASS signature\nPASS signed body binds merkle\nPASS prereg freeze\nPASS freeze precedes run\nPASS salt commitments\nPASS salt revealed after run\nPASS source withheld\nPASS no engine leak text\nPASS episodes\nPASS episode grid\nPASS summary\nPASS verdict\nPASS name rule\nPASS hypotheses\nPASS mcnemar\nPASS finding counts\nPASS report verdict\nPASS acceptance\nPASS external\nPASS deviations\nPASS resources\nPASS row chain length\nPASS row chain values\nPASS checkpoint\nPASS chain links\nPASS chain file\nPASS finding multiple\nPASS public summary\nPASS headline\n36/36 checks passed",
+ "passed": true
+}
